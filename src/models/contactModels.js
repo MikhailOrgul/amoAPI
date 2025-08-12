@@ -46,4 +46,4 @@ class contactModel {
     }
 }
 
-module.exports = contactModel
+module.exports = contactModel 
